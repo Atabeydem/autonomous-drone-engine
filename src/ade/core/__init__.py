@@ -10,6 +10,7 @@ from .rotation import (
     rotation_z,
     is_rotation_matrix,
 )
+from .euler import EulerAngles
 
 __all__ = [
     "Vector2",
@@ -21,4 +22,5 @@ __all__ = [
     "rotation_y",
     "rotation_z",
     "is_rotation_matrix",
+    "EulerAngles",
 ]
