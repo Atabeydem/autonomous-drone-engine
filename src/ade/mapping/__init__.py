@@ -1,0 +1,1 @@
+"""Spatial map representations."""
