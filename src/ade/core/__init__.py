@@ -11,6 +11,7 @@ from .rotation import (
     is_rotation_matrix,
 )
 from .euler import EulerAngles
+from .quaternion import Quaternion
 
 __all__ = [
     "Vector2",
@@ -23,4 +24,5 @@ __all__ = [
     "rotation_z",
     "is_rotation_matrix",
     "EulerAngles",
+    "Quaternion",
 ]
